@@ -1,0 +1,15 @@
+Welcome to the Joutai wiki!
+
+Here is some explanation for the example States already in place:
+
+## CountdownState.cs
+Shows a countdown timer. Requires assignment of a canvas object to render to.
+TODO: Inside Start(), the state should search for the active camera, create a canvas as a billboard to that camera and render the timer there.
+
+## InstructionState.cs
+Shows instructions that are navigated either with a mouse click or a wand etc.
+TODO: Inside Start(), the state should search for the active camera, create a canvas as a billboard to that camera and render the text there.
+
+## ViveWandState.cs
+### REQUIRES STEAM_VR!!!
+This state exposes a triggerPressed() method that is called every time the participant presses the vive trigger. 
