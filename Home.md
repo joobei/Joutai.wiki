@@ -1,10 +1,10 @@
 ![joutai logo](joutai-logo.png)
-Welcome to the Joutai wiki!
 
+# Welcome to the Joutai wiki!
 Here is some explanation for the example States already in place:
 
 ## CountdownState.cs
-Shows a countdown timer. Requires assignment of a canvas object to render to.
+Shows a countdown timer. Requires assignment of a text object to render to.
 TODO: Inside Start(), the state should search for the active camera, create a canvas as a billboard to that camera and render the timer there.
 
 ## InstructionState.cs
