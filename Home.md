@@ -3,12 +3,12 @@
 # Welcome to the Joutai wiki!
 Here is some explanation for the example States already in place:
 
-* CountdownState.cs
+* ![countdown state screenshot](countdown-state-screenshot.png) CountdownState.cs
   * Shows a countdown timer. Requires assignment of a text object to render to.
   * TODO:
   - [ ] the state should search for the active camera, create a canvas as a billboard to that camera and render the timer there.
 
-* InstructionState.cs
+* ![instruction state screenshot](instruction-state-screenshot.png) InstructionState.cs
   * Shows instructions that are navigated either with a mouse click or a wand etc.
   * TODO:
   - [ ] Inside Start(), the state should search for the active camera, create a canvas as a billboard to that camera and render the text there.
