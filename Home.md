@@ -1,3 +1,4 @@
+![joutai logo](joutai-logo.png)
 Welcome to the Joutai wiki!
 
 Here is some explanation for the example States already in place:
