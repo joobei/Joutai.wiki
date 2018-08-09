@@ -1,7 +1,13 @@
 ![joutai logo](joutai-logo.png)
 
-# Welcome to the Joutai wiki!
-Here is some explanation for the example States already in place:
+## Usage:
+* Create a class that inherits from :State
+* Drag in GameObject
+* Drag needed objects in neededObjects List<>
+* Mark objects "Permanent" if you want Joutai to NOT disable them (i.e. leave them alone).
+* Call AdvanceState() to move to next state when done.
+
+Explanation for the example States already in place:
 
 * ![countdown state screenshot](countdown-state-screenshot.png?s=250)
 
